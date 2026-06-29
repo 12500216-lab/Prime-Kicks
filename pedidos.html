@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jaini+Purva&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="pedidos.css">
+    <title>PRIME KICKS</title>
+</head>
+<body>
+
+    <header>
+        <h1>FAZER PEDIDO</h1>
+    </header>
+
+    <main class="pedido-grid">
+
+        <!-- Dados do cliente -->
+        <section class="card cliente">
+            <h2>Dados do Cliente</h2>
+
+            <input type="text" placeholder="Nome Completo">
+            <input type="email" placeholder="E-mail">
+            <input type="tel" placeholder="Telefone">
+            <input type="text" placeholder="CPF">
+        </section>
+
+        <!-- Endereço -->
+        <section class="card endereco">
+            <h2>Endereço</h2>
+
+            <input type="text" placeholder="CEP">
+            <input type="text" placeholder="Rua">
+            <input type="text" placeholder="Número">
+            <input type="text" placeholder="Bairro">
+            <input type="text" placeholder="Cidade">
+            <input type="text" placeholder="Estado">
+        </section>
+
+        <!-- Produto -->
+      
+            <div class="produto-box">
+                <h2>Produtos</h2>
+            
+                <div class="lista-produtos">
+            
+                    <div class="produto-item">
+                        <input type="checkbox" id="tenis1">
+            
+                        <img src="imagens/T1.jpg" alt="Nike Dunk Low">
+            
+                        <div class="info-produto">
+                            <h3>Nike Dunk Low</h3>
+                            <p>R$ 854,99</p>
+            
+                            <label>Quantidade:</label>
+                            <input type="number" min="1" value="1">
+                        </div>
+                    </div>
+            
+                    <div class="produto-item">
+                        <input type="checkbox" id="tenis2">
+            
+                        <img src="imagens/T7.jpg" alt="Nike Air Force">
+            
+                        <div class="info-produto">
+                            <h3>Nike Air Force 1</h3>
+                            <p>R$ 699,99</p>
+            
+                            <label>Quantidade:</label>
+                            <input type="number" min="1" value="1">
+                        </div>
+                    </div>
+            
+                    <div class="produto-item">
+                        <input type="checkbox" id="tenis3">
+            
+                        <img src="imagens/T2.png" alt="Adidas Campus">
+            
+                        <div class="info-produto">
+                            <h3>Adidas Campus</h3>
+                            <p>R$ 599,99</p>
+            
+                            <label>Quantidade:</label>
+                            <input type="number" min="1" value="1">
+                        </div>
+                    </div>
+            
+                </div>
+            </div>
+
+        <!-- Pagamento -->
+        <section class="card pagamento">
+            <h2>Pagamento</h2>
+
+            <select>
+                <option>Cartão de Crédito</option>
+                <option>PIX</option>
+                <option>Boleto</option>
+            </select>
+
+            <input type="text" placeholder="Nome no Cartão">
+            <input type="text" placeholder="Número do Cartão">
+            <input type="text" placeholder="Validade">
+            <input type="text" placeholder="CVV">
+        </section>
+
+        <!-- Resumo -->
+        <section class="card resumo">
+            <h2>COMPRA</h2>
+            <div class="resumo-compra">
+                <div class="linha">
+                    <span>Produtos</span>
+                    <span id="valor-produtos">R$ 0,00</span>
+                </div>
+            
+                <div class="linha">
+                    <span>Frete</span>
+                    <span id="valor-frete">R$ 25,00</span>
+                </div>
+            
+                <div class="linha total">
+                    <span>Total</span>
+                    <span id="valor-total">R$ 25,00</span>
+                </div>
+            </div>
+
+            <button>FINALIZAR PEDIDO</button>
+        </section>
+       
+
+    </main>
+    <footer id="pé">
+        <div>
+            <h1 id="contato">CONTATO</h1>
+            <p class="contato2">primekicks@gmail.com</p>
+            <p class="contato3">+31 99517-7879</p>
+        <ul id="pag">
+            <li class="nav-btn"><a href="index.html" class="nav-link">INÍCIO</a></li>
+            <li class="nav-btn"><a href="qm.html" class="nav-link">QUEM SOMOS</a></li>
+            <li class="nav-btn"><a href="produtos.html" class="nav-link">PRODUTOS</a></li>
+            <li class="nav-btn"><a href="pedidos.html" class="nav-link">PEDIDOS</a></li>
+            <li class="nav-btn"><a href="cadastro.html" class="nav-link">CADASTRO</a></li>
+        </ul>
+        </div>
+    </footer>
+    
+</body>
+</html>

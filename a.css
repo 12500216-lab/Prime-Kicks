@@ -1,0 +1,31 @@
+*{
+    background-color: rgb(0, 0, 0);
+}
+
+#logo{
+    margin-top: -50px;
+    width: 900px;
+    height: 900px;
+}
+
+#header{
+    color: white;
+    list-style: none;
+    margin-left: 1250px;
+    margin-top: -600px;
+    display: grid;
+    grid-template-columns: 200px;
+}
+
+.nav-btn{
+    font-weight: 700px;
+    padding: 10px;
+    font-family: "Jaini Purva", system-ui;
+    font-size: 40px;
+}
+
+.nav-link{
+    color: white;
+    text-decoration: none;
+}
+

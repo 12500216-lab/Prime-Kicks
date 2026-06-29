@@ -1,0 +1,91 @@
+*{
+    margin: 0;
+}
+body{
+    background-color: #242424f8;
+    height: 1000px;
+}
+
+.prime{
+    width: 120px;
+    height: 120px;
+}
+
+#qm{
+    color: white;
+    margin-left: 650px;
+    margin-top: -300px;
+    font-family: "Jaini Purva", system-ui;
+    text-align: center;
+    width: 600PX;
+}
+
+#somos{
+    font-size: 80px;
+    margin-top: 200px;
+}
+
+.juse{
+    font-size: 30px; 
+}
+
+.nav-btn{
+    font-weight: 700px;
+    padding: 10px;
+    font-family: "Jaini Purva", system-ui;
+    font-size: 40px;
+}
+.nav-link{
+    color: white;
+    text-decoration: none;
+}
+
+#qm2{
+    color: white;
+    font-family: "Jaini Purva", system-ui;
+    text-align: center;
+    
+}
+
+.somos2{
+    font-size: 80px;
+    margin-left: 650px;
+    width: 600PX;
+}
+
+.alice{
+    font-size: 30px;
+    width: 800px;
+    margin-left: 550px;
+}
+
+.mulherzinha1{
+    width: 700px;
+    height: 900px;
+}
+
+#pé{
+    background-color: rgb(104, 0, 0);
+    height: 600px;
+    font-family: "Jaini Purva", system-ui;
+    color: white;
+}
+#contato{
+    font-size: 80px;
+    margin-left: 740px;
+}
+.contato2{
+     margin-left: 660px;
+     font-size: 40px;
+}
+
+.contato3{
+margin-left: 740px;
+font-size: 40px;
+}
+
+#pag{
+    display: grid;
+    grid-template-columns: 200px;
+    list-style: none;
+}

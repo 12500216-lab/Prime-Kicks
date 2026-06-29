@@ -1,0 +1,173 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Jaini Purva", system-ui;
+}
+
+body{
+    background-color: #232323;
+    color: white;
+    min-height: 100vh;
+}
+
+/* TOPO */
+
+header{
+    background-color: rgb(104, 0, 0);
+    text-align: center;
+    padding: 25px;
+    margin-bottom: 40px;
+}
+
+header h1{
+    font-size: 3rem;
+    color: white;
+}
+
+/* GRID */
+
+.cadastro-container{
+    width: 90%;
+    max-width: 1500px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+/* BOXES */
+
+.cadastro-box{
+    background-color: rgb(104, 0, 0);
+    border-radius: 12px;
+    padding: 25px;
+
+    display: grid;
+    gap: 15px;
+
+    background: #2b2b2b;
+}
+
+.cadastro-box h2{
+    text-align: center;
+    margin-bottom: 10px;
+    font-size: 2rem;
+}
+
+/* INPUTS */
+
+input{
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 5px;
+
+    background: #dcdcdc;
+    font-size: 1rem;
+}
+
+input:focus{
+    background-color: rgb(104, 0, 0);
+}
+
+/* CHECKBOX */
+
+.checkbox{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.checkbox input{
+    width: auto;
+}
+
+/* BOTÃO */
+
+button{
+    margin-top: 15px;
+    padding: 15px;
+
+    border: none;
+    cursor: pointer;
+
+    background:  rgb(104, 0, 0);
+    color: white;
+
+    font-size: 1.1rem;
+    font-weight: bold;
+
+    transition: .3s;
+}
+
+button:hover{
+    background:  rgb(104, 0, 0);
+}
+
+/* LOGIN */
+
+.login-link{
+    text-align: center;
+    margin-top: 10px;
+}
+
+.login-link a{
+    color: #00ff88;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.login-link a:hover{
+    text-decoration: underline;
+}
+
+/* RESPONSIVO */
+
+@media(max-width: 1100px){
+    .cadastro-container{
+        grid-template-columns: 1fr;
+    }
+
+    header h1{
+        font-size: 2rem;
+    }
+}
+
+#pé{
+    background-color: rgb(104, 0, 0);
+    height: 600px;
+    font-family: "Jaini Purva", system-ui;
+    color: white;
+}
+#contato{
+    font-size: 80px;
+    margin-left: 740px;
+}
+.contato2{
+     margin-left: 660px;
+     font-size: 40px;
+}
+
+.contato3{
+margin-left: 740px;
+font-size: 40px;
+}
+
+#pag{
+    display: grid;
+    grid-template-columns: 200px;
+    list-style: none;
+}
+.nav-btn{
+    font-weight: 700px;
+    padding: 10px;
+    font-family: "Jaini Purva", system-ui;
+    font-size: 40px;
+}
+.nav-link{
+    color: white;
+    text-decoration: none;
+}
